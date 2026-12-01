@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfolio en ligne de Rybakova" />
+    <title>Mon CV</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main"> Aller au contenu principal </a>
+
+    <!-- Header -->
+
+    <header class="header">
+      <a class="header__logo" href="#accueil">RT</a>
+
+      <!-- Navigation Mobile -->
+      <nav class="header__nav--mobile" aria-label="Navigation mobile">
+        <details class="header__menu">
+          <summary>Menu</summary>
+
+          <ul class="header__list">
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#competences">Compétences</a></li>
+            <li><a href="#experiences">Expériences</a></li>
+            <li><a href="#projets">Projets</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </details>
+      </nav>
+
+      <!-- Navigation Tablet et Desktop -->
+      <nav class="header__nav--desktop" aria-label="Navigation principale">
+        <ul class="header__list">
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#competences">Compétences</a></li>
+          <li><a href="#experiences">Expériences</a></li>
+          <li><a href="#projets">Projets</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a class="header__button" href="#contact">Contactez-moi</a>
+    </header>
+
+    <main id="main">
+      <!-- Hero -->
+
+      <section class="hero" id="accueil">
+        <article class="hero__content">
+          <h1>Rybakova Tetiana</h1>
+
+          <h2>Développeuse Web & Web Mobile</h2>
+
+          <p>
+            Développeuse Web en formation Titre Professionnel DWWM, je conçois
+            des interfaces modernes, responsive et accessibles conformes aux
+            standards W3C et WCAG 2.1.
+          </p>
+
+          <div class="hero__buttons">
+            <a class="hero__button" href="#contact">Contactez-moi</a>
+            <a class="hero__button hero__button--secondary" href="#projets">
+              Voir mes projets
+            </a>
+          </div>
+        </article>
+
+        <figure class="hero__image">
+          <img
+            src="assets/images/portrait.JPG"
+            alt="Portrait de Rybakova Tetiana"
+          />
+        </figure>
+      </section>
+
+      <!-- Compétences -->
+      <section class="competences" id="competences">
+        <h2>Compétences</h2>
+
+        <ul class="competences__list">
+          <li>HTML5 Sémantique</li>
+          <li>CSS3 / Flexbox</li>
+          <li>CSS Grid</li>
+          <li>Responsive Design</li>
+          <li>Animations CSS</li>
+          <li>Accessibilité WCAG</li>
+          <li>Validation W3C</li>
+          <li>Git / GitHub</li>
+          <li>Maquettage Figma</li>
+          <li>JavaScript</li>
+          <li>PHP Orienté Objet</li>
+          <li>SQL / MariaDB</li>
+        </ul>
+      </section>
+
+      <!-- Expériences -->
+
+      <section class="experiences" id="experiences">
+        <h2>Expériences & Formations</h2>
+
+        <article class="experiences__item">
+          <time datetime="2026">2026 – Présent</time>
+
+          <section>
+            <h3>Formation Titre Professionnel DWWM</h3>
+            <p class="experiences__place">GRETA Orléans</p>
+            <p>
+              Conception d'interfaces web statiques et dynamiques responsive,
+              validation W3C, accessibilité WCAG et développement back-end PHP /
+              SQL.
+            </p>
+          </section>
+        </article>
+
+        <article class="experiences__item">
+          <time datetime="2024">2023 – 2024</time>
+
+          <section>
+            <h3>Formation Data Analyst</h3>
+            <p class="experiences__place">CEFIM Orléans école de la tech</p>
+            <p>
+              Excel : TCD, formules, fonctions de recherche, analyse de données.
+              Power BI. Python et SQL : bases.
+            </p>
+          </section>
+        </article>
+
+        <article class="experiences__item">
+          <time datetime="2022">2003 – 2022</time>
+
+          <section>
+            <h3>Enseignante-chercheuse</h3>
+            <p class="experiences__place">
+              Établissements d’enseignement supérieur, Ukraine
+            </p>
+            <p>
+              Enseignement, recherche et création de supports pédagogiques.
+              Collecte, traitement et mise à jour de données.Gestion de
+              publications dans des bases de données et sur le site d’une revue
+              scientifique.
+            </p>
+          </section>
+        </article>
+      </section>
+
+      <!-- Projets -->
+
+      <section class="projets" id="projets">
+        <h2>Projets</h2>
+
+        <section class="projets__grid">
+          <article class="projets__card">
+            <figure>
+              <img
+                src="assets/images/cafe.jpg"
+                alt="Site web du Café L'Atelier"
+              />
+              <figcaption>
+                <h3>Projet 01 — Café L'Atelier</h3>
+                <p>
+                  Site vitrine responsive pour un torréfacteur artisanal avec
+                  carte interactive accessible.
+                </p>
+              </figcaption>
+            </figure>
+
+            <ul class="projets__tags">
+              <li>HTML5</li>
+              <li>Flexbox</li>
+              <li>WCAG</li>
+            </ul>
+
+            <a href="#contact">Voir le projet →</a>
+          </article>
+
+          <article class="projets__card">
+            <figure>
+              <img src="assets/images/culture.jpg" alt="Webzine Tech" />
+              <figcaption>
+                <h3>Projet 02 — Webzine Tech</h3>
+                <p>
+                  Mise en page éditoriale multi-colonnes réalisée en CSS Grid
+                  avec transitions douces.
+                </p>
+              </figcaption>
+            </figure>
+
+            <ul class="projets__tags">
+              <li>CSS Grid</li>
+              <li>W3C</li>
+              <li>Animations</li>
+            </ul>
+
+            <a href="#contact">Voir le projet →</a>
+          </article>
+
+          <article class="projets__card">
+            <figure>
+              <img
+                src="assets/images/galerie.jpg"
+                alt="Galerie photographique"
+              />
+              <figcaption>
+                <h3>Projet 03 — Galerie Photo</h3>
+                <p>
+                  Portfolio photographique responsive optimisé mobile-first avec
+                  mode mouvement réduit.
+                </p>
+              </figcaption>
+            </figure>
+
+            <ul class="projets__tags">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>Responsive</li>
+            </ul>
+
+            <a href="#contact">Voir le projet →</a>
+          </article>
+        </section>
+      </section>
+
+      <!-- Contact -->
+
+      <section class="contact" id="contact">
+        <h2>Contact</h2>
+
+        <section class="contact__grid">
+          <article class="contact__info">
+            <p>
+              Un projet, une opportunité de stage ou d'emploi ? <br />N'hésitez
+              pas à me contacter.
+            </p>
+
+            <address>
+              <p>
+                <span class="contact__icon" aria-hidden="true">☎</span>
+                <span
+                  ><strong><small>Téléphone :</small><br /></strong> 06 11 18 76
+                  90</span
+                >
+              </p>
+
+              <p>
+                <span class="contact__icon" aria-hidden="true">✉</span>
+                <span
+                  ><strong><small>E-mail :</small><br /></strong>
+                  rybakova.tetiana@gmail.com</span
+                >
+              </p>
+
+              <p>
+                <span class="contact__icon" aria-hidden="true">📍</span>
+                <span
+                  ><strong><small>Localisation :</small><br /></strong> 45000
+                  Orléans</span
+                >
+              </p>
+
+              <p>
+                <span class="contact__icon" aria-hidden="true">GH</span>
+                <span
+                  ><strong><small>GitHub :</small><br /></strong>
+                  <a href="https://github.com/alcubens" target="_blank">
+                    https://github.com/alcubens
+                  </a>
+                </span>
+              </p>
+            </address>
+          </article>
+
+          <form class="contact__form" action="#" method="post">
+            <label for="nom">Nom complet *</label>
+            <input
+              type="text"
+              id="nom"
+              name="nom"
+              placeholder="Ex. Marie Dupont"
+              required
+            />
+
+            <label for="email">Adresse e-mail *</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="marie.dupont@exemple.fr"
+              required
+            />
+
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" rows="3" required></textarea>
+
+            <button type="submit">Envoyer le message</button>
+          </form>
+        </section>
+      </section>
+    </main>
+
+    <!-- Footer -->
+
+    <footer class="footer">
+      <a class="footer__logo" href="#accueil" aria-label="Retour à l'accueil">
+        RT
+      </a>
+
+      <p class="footer__copyright">
+        © 2026 Rybakova Tetiana — Tous droits réservés
+      </p>
+
+      <nav class="footer__social" aria-label="Réseaux sociaux">
+        <ul>
+          <li>
+            <a href="#" aria-label="GitHub">GH</a>
+          </li>
+          <li>
+            <a href="#" aria-label="LinkedIn">IN</a>
+          </li>
+          <li>
+            <a href="#contact" aria-label="E-mail">@</a>
+          </li>
+        </ul>
+      </nav>
+    </footer>
+  </body>
+</html>
